@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+*.sarif
+
+# The dataset CSVs are shipped in dataset/dataset.zip (they contain real-looking credentials
+# from public repositories); extracted or rebuilt copies stay local.
+dataset/*.csv
+dataset/split/
+!dataset/sources.csv

@@ -1,0 +1,58 @@
+repo,url,commit,license,labeled_findings,secret_findings
+GitGuardian_ggshield,https://github.com/GitGuardian/ggshield,f82d8f3b7fd3b17404cceece5b84b4f7bbef0ad6,MIT,432,44
+OWASP_NodeGoat,https://github.com/OWASP/NodeGoat,c5cb68a7084e4ae7dcc60e6a98768720a81841e8,Apache-2.0,23,8
+OWASP_SecurityShepherd,https://github.com/OWASP/SecurityShepherd,14c195a0b83e84997f57a54d17d749fa33a6f002,GPL-3.0,422,13
+OWASP_Vulnerable-Web-Application,https://github.com/OWASP/Vulnerable-Web-Application,c0f2689f4adc3dab4e310a4c709bbee9386c6b02,GPL-3.0,1,0
+OWASP_crAPI,https://github.com/OWASP/crAPI,b5fc307f3e5f875809b095b771108ef342a33724,Apache-2.0,245,5
+OWASP_iGoat-Swift,https://github.com/OWASP/iGoat-Swift,8c8a8ed6051279f06098f72d6d5aeeb65f8905f2,GPL-3.0,972,11
+OWASP_railsgoat,https://github.com/OWASP/railsgoat,f5951f13089d85c979de09e7da3c8c0fb982f94a,MIT,37,16
+RhinoSecurityLabs_cloudgoat,https://github.com/RhinoSecurityLabs/cloudgoat,63c65bd26edc6919499adfa20b176c450e35c33c,BSD,244,6
+Samsung_CredSweeper,https://github.com/Samsung/CredSweeper,38f26805235a60798f04165c6bfb091569a03026,MIT,1205,641
+SasanLabs_VulnerableApp,https://github.com/SasanLabs/VulnerableApp,fb7bdd5509309134e678d5f70c8a00479a13cfbf,Apache-2.0,166,17
+Skyscanner_whispers,https://github.com/Skyscanner/whispers,5832bf74dcb127128ba653ed87601c927124b5aa,Apache-2.0,116,31
+Yelp_detect-secrets,https://github.com/Yelp/detect-secrets,5e141933554a0b74e7341841f318be21e895339c,Apache-2.0,204,19
+americanexpress_earlybird,https://github.com/americanexpress/earlybird,573753e6f39a02293d4a250878e66664aefa674a,Apache-2.0,98,23
+ansible_ansible,https://github.com/ansible/ansible,4a712d288d3282d2ef889d40e0d14ece1ab56e0e,GPL-3.0,1220,71
+apache_airflow,https://github.com/apache/airflow,8699a93e659038ae7726446a87d4857d75aa534f,Apache-2.0,9083,657
+appsecco_dvna,https://github.com/appsecco/dvna,9ba473add536f66ac9007966acb2a775dd31277a,MIT,17,2
+awslabs_git-secrets,https://github.com/awslabs/git-secrets,7d6b970cbd3c216353cb22b383b70c150140662e,Apache-2.0,6,0
+bitwarden_server,https://github.com/bitwarden/server,ebefe07ad1ba49bd23616bfd6009f31df902f732,see LICENSE.txt,1458,402
+bridgecrewio_cfngoat,https://github.com/bridgecrewio/cfngoat,0c09b69cfc3dbc6cb3ef01883415c35c588ced48,unknown (no LICENSE file),22,0
+bridgecrewio_terragoat,https://github.com/bridgecrewio/terragoat,729f8da62c6a85ce4af5ad3d123de97776d954c4,Apache-2.0,8,0
+cr0hn_vulnerable-node,https://github.com/cr0hn/vulnerable-node,d68f2a3c9277ece2c2feb9976052033bdecd7fbe,BSD,64,6
+digininja_DVWA,https://github.com/digininja/DVWA,a1978a2fed195acd093010af6395f86a281537ca,GPL-3.0,102,6
+django_django,https://github.com/django/django,9425a85c90c2640f45e311fe2dd1f912553100d1,BSD,1318,141
+dolevf_Damn-Vulnerable-GraphQL-Application,https://github.com/dolevf/Damn-Vulnerable-GraphQL-Application,a961308c02d1fb462b192681c336b0739e432da7,MIT,27,9
+erev0s_VAmPI,https://github.com/erev0s/VAmPI,f16052dce83f05847133ec98f01c5193a41de7d8,MIT,23,1
+expressjs_express,https://github.com/expressjs/express,43fca52d28a422c8be48fd489cbd4f2d6152bab6,MIT,19,4
+gin-gonic_gin,https://github.com/gin-gonic/gin,0f09c3a9b4626d9fe9979cf4d0521d6ae32ab646,MIT,206,1
+gitleaks_gitleaks,https://github.com/gitleaks/gitleaks,5f6ec56cfa6f8c67648d863582c7ae2f206d5c1c,MIT,238,56
+globocom_secDevLabs,https://github.com/globocom/secDevLabs,10be438496e928c66567749f0aaf0bb976052bc9,BSD,865,22
+hashicorp_vault,https://github.com/hashicorp/vault,e07d708b50c61800ee52c84b82d687b933d52dcb,BUSL-1.1,4254,319
+ine-labs_AWSGoat,https://github.com/ine-labs/AWSGoat,0ca9678211403d94bf42b53c6d575f2c59c89270,MIT,67,11
+jerryhoff_WebGoat.NET,https://github.com/jerryhoff/WebGoat.NET,1c6cab19f9029673cd98ba8624bf9cc91d04bae9,unknown (no LICENSE file),51,4
+jhipster_generator-jhipster,https://github.com/jhipster/generator-jhipster,e0867d58f577b34ab38c2ae9bbeeda7648cc1217,Apache-2.0,923,46
+keycloak_keycloak,https://github.com/keycloak/keycloak,1b78daf724cb85c502e264cd84191cc4317f088c,Apache-2.0,3193,214
+laravel_framework,https://github.com/laravel/framework,753f33ea6d105909732d42f4334682989288ef5c,MIT,1255,16
+laravel_laravel,https://github.com/laravel/laravel,def7ce14811161f3c689a71ca8abc1369da44bd6,unknown (no LICENSE file),19,0
+madhuakula_kubernetes-goat,https://github.com/madhuakula/kubernetes-goat,723a0db478f050d173d23b4ce5044b65bce0bdd0,MIT,19,0
+mastodon_mastodon,https://github.com/mastodon/mastodon,5e90ca846aad85ba181efc23bd4b3a6789c872cc,AGPL-3.0,1203,27
+nVisium_django.nV,https://github.com/nVisium/django.nV,a48901f106da4888417339b7b44b8ed56b64c63f,GPL-2.0,10,5
+nextcloud_server,https://github.com/nextcloud/server,975d9b788bc95fc281f945bb02173a772d0a2fb9,AGPL-3.0,5514,75
+pallets_flask,https://github.com/pallets/flask,49943b5a94413a530761350f04e896f76e8d620e,BSD,44,2
+payatu_diva-android,https://github.com/payatu/diva-android,2bb63b531ba66c22563ac0911973389e2a0cb723,GPL-3.0,9,0
+psf_requests,https://github.com/psf/requests,3c7baaa05ab4aa49cc819ce3a819d260de19c157,Apache-2.0,111,1
+rapid7_hackazon,https://github.com/rapid7/hackazon,4e8197ec908413859ad75ba185c934144d43877c,Apache-2.0,1248,24
+sirwart_ripsecrets,https://github.com/sirwart/ripsecrets,34c9e03cfa9a0b2c4576dcce6bd624e743c1c355,MIT,8,7
+snoopysecurity_dvws-node,https://github.com/snoopysecurity/dvws-node,05e1b6fafd38fa37e8c1d9a909e375016fcc6e88,GPL-3.0,201,78
+spring-projects_spring-petclinic,https://github.com/spring-projects/spring-petclinic,500158f732419217507c7656904b8e6aa1bcc0d6,Apache-2.0,7,0
+spring-projects_spring-security,https://github.com/spring-projects/spring-security,6eb2671886f0565ccb8bc425bc5c5b73243fce61,Apache-2.0,1117,92
+stamparm_DSVW,https://github.com/stamparm/DSVW,9ca3c9acf3defa0a6148d40e5f5cebeb5dcbb908,see LICENSE,13,0
+strapi_strapi,https://github.com/strapi/strapi,5d211b36c16ff9df37a32fe461333e0e9e10c3f0,MIT,3442,265
+trufflesecurity_test_keys,https://github.com/trufflesecurity/test_keys,0416560b1330d8ac42045813251d85c688717eaf,unknown (no LICENSE file),0,0
+trufflesecurity_trufflehog,https://github.com/trufflesecurity/trufflehog,188766766fd81cde66e5500b0db0379235637134,AGPL-3.0,3576,354
+we45_Vulnerable-Flask-App,https://github.com/we45/Vulnerable-Flask-App,b6a4f97afd466e83e1f60781494252dec1c37039,unknown (no LICENSE file),10,2
+wrongsecrets,https://github.com/OWASP/wrongsecrets,60d9a6d52e497cc97a8110487926f67830dd0263,AGPL-3.0,169,19
+WebGoat,https://github.com/WebGoat/WebGoat.git,4e98f1cbbf896fdd06edcc9930515ebe0ade7c69,GPL-2.0-or-later,224,33
+juice-shop,https://github.com/juice-shop/juice-shop.git,266448aba68cd8ba5915f526a128da4fa7bc3f9f,MIT,808,156
+leaky-repo,https://github.com/Plazmaz/leaky-repo.git,2e951359cac53addbee56437da3ffb546e3dfe24,MIT,12,9
